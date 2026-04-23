@@ -1649,6 +1649,7 @@ API | Description | Auth | HTTPS | CORS |
 <br >
 ### Text Analysis
 API | Description | Auth | HTTPS | CORS |
+| Obedience Text API | https://theoxicew-obedience-text-api.hf.space | Free AI text utilities (summarize, sentiment, keywords, translate, clean) | No | API |
 |:---|:---|:---|:---|:---|
 | [Code Detection API](https://codedetectionapi.runtime.dev) | Detect, label, format and enrich the code in your app or in your data pipeline | `OAuth` | Yes | Unknown |
 | [apilayer languagelayer](https://languagelayer.com/) | Language Detection JSON API supporting 173 languages | `OAuth` | Yes | Unknown |
