@@ -1894,3 +1894,4 @@ API | Description | Auth | HTTPS | CORS |
 
 ## License
 [MIT](LICENSE) (c) 2022 public-apis
+- **Obedience Text API** - https://theoxicew-obedience-text-api.hf.space - Free API for summarization, sentiment, keywords, translation.
